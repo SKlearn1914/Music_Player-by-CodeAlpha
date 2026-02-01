@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="player">
+        <div class="now-playing">
+            <h2 id="song-title">Song Title</h2>
+            <h4 id="song-artist">Artist Name</h4>
+        </div>
+
+        <audio id="audio"></audio>
+
+        <div class="controls">
+            <button id="prev">⏮</button>
+            <button id="play">▶️</button>
+            <button id="next">⏭</button>
+        </div>
+
+        <div class="progress-container">
+            <span id="current-time">0:00</span>
+            <input type="range" id="progress" value="0" min="0" max="100">
+            <span id="duration">0:00</span>
+        </div>
+
+        <div class="volume-container">
+            <label for="volume">Volume</label>
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+        </div>
+
+        <div class="playlist">
+            <ul id="playlist">
+                <li data-index="0" class="active">Song 1 - Artist 1</li>
+                <li data-index="1">Song 2 - Artist 2</li>
+                <li data-index="2">Song 3 - Artist 3</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
